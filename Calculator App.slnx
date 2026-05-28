@@ -1,3 +1,8 @@
 <Solution>
-  <Project Path="Calculator App/Calculator App.csproj" />
+  <Folder Name="/Solution Items/">
+    <File Path="gitignore" />
+  </Folder>
+  <Project Path="Calculator App/Calculator App.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>
