@@ -7,7 +7,7 @@
     Title="Calculator_App">
 
     <ShellContent
-        Title="Home"
+        Title="Calculator"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
 
